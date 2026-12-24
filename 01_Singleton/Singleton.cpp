@@ -15,14 +15,14 @@ class SingletonUpdated{
     private:
     static SingletonUpdated* instance; // variable ptr to point to constructor
     //typed static so it can be called without creating the object of this class
-    static mutex mtx;
+    // static mutex mtx;
     SingletonUpdated(){
         cout<<"Singleton constructor is called"<<endl;
     }
     public:
     static SingletonUpdated* getInstance(){
         if(instance==nullptr){
-            lock_guard<mutex> lock(mtx); //lock for thread safety;
+            // lock_guard<mutex> lock(mtx); //lock for thread safety;
             if(instance==nullptr){// double locking
 
                 instance=new SingletonUpdated();
@@ -32,7 +32,7 @@ class SingletonUpdated{
     }
 };
 SingletonUpdated* SingletonUpdated::instance=nullptr; // this is how static variable are initiated in c++
-mutex SingletonUpdated::mtx;
+// mutex SingletonUpdated::mtx;
 
 
 int main(){
