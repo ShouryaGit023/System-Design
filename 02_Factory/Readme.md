@@ -156,3 +156,7 @@ classDiagram
     KingBurger ..> WheatBurger : creates
     KingBurger ..> WheatGarlicBread : creates
 ```
+
+## Uses
+- Notification System( sms, email, push)
+- Separation of Object Creation Logic
