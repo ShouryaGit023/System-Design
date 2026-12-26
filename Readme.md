@@ -12,3 +12,5 @@
 - Builder with director -> provide general used templates to client 
 - Step Builder -> creating objects step by step with validation 
 
+
+## 4. Strategy Pattern
